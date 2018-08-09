@@ -3,6 +3,7 @@ This applies to lectures and written notes:
 ## Week 1 - Overview of the App (Running locally)
 
   Benefits? Understanding of the app architecture
+  
   OCI: None
 
   - Single-Page JavaScript app
@@ -14,6 +15,7 @@ This applies to lectures and written notes:
 ## Week 2 VMs
 
   Benefits?  Publicly-accessible. Scriptable/checkpoint/backups. Consistent OS.
+
   OCI:  Cloud instances. Shapes. Security Groups & security lists
 
   - Creating an OCI VM
@@ -28,7 +30,8 @@ This applies to lectures and written notes:
 ## Week 3 Docker & Containers
 
   Benefits?  Easy deployment.  Local dev & deployment environment are the same (ie Linux+containers).
-  OCI: OCIR
+
+  OCI: OCIR (Image Registry)
 
   - Containerize (MySQL), Java App, (Nginx)
   - CI pipeline is building docker images
@@ -41,6 +44,7 @@ Question: Do we need to talk about load-balancers this week? or at all?
 ## Week 4 K8s (OKE!)
 
   Benefits? Single place to define multi-container apps.  Upgrade/rollback.  R/G deployment of new versions.
+
   OCI: OKE.  MySQL Operator
 
   - Create an OKE cluster
@@ -52,6 +56,7 @@ Question: Do we need to talk about load-balancers this week? or at all?
 ## Week 5 Metrics, monitoring for observability - and also metrics for autoscaling
 
   Benefits?
+
   OCI:
   
   - Client-side load generator
