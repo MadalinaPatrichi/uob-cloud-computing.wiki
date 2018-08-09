@@ -1,7 +1,5 @@
 Has 3 components:
 
-The app:
-
 ## Database
 MySQL. Spring boot can create the schema but we need to create a user by hand.
 
