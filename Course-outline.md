@@ -9,7 +9,6 @@ This applies to lectures and written notes:
   - Single-Page JavaScript app
   - Spring Boot API
   - MySQL for persistence
-  - Image attatchements written to disk
   - CI pipeline builds a Jar
 
 ## Week 2 VMs
